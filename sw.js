@@ -1,5 +1,5 @@
-const CACHE='studytime-v2.1';
-const FILES=['./','index.html','style.css','core.js','plan.js','app.js','manifest.json','icon-192.png','icon-512.png'];
+const CACHE='studytime-v2.1.1';
+const FILES=['./','index.html','style.css?v=0211','core.js?v=0211','plan.js?v=0211','app.js?v=0211','manifest.json','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   await cache.addAll(FILES.map(p=>new Request(p,{cache:'reload'})));
